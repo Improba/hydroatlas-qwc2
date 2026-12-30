@@ -1,0 +1,46 @@
+# Lancer : docker compose up -d --build   puis ouvrir http://localhost:8088
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_DB: hydroatlas
+      POSTGRES_PASSWORD: hydroatlas
+    volumes:
+      - ./db/01-schema.sql:/docker-entrypoint-initdb.d/20-schema.sql:ro
+      - ./db/02-donnees.sql:/docker-entrypoint-initdb.d/21-donnees.sql:ro
+    healthcheck:
+      # -h : l'instance temporaire d'initialisation n'écoute pas en TCP
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d hydroatlas"]
+      interval: 3s
+      retries: 40
+
+  qgis:
+    image: sourcepole/qwc-qgis-server:3.40
+    volumes:
+      - ./qgis:/data:ro
+      - ./qgis/pg_service.conf:/etc/postgresql-common/pg_service.conf:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Recrée qgis/hydroatlas.qgs : docker compose run --rm projet
+  projet:
+    image: sourcepole/qwc-qgis-server:3.40
+    profiles: ["outils"]
+    user: "${UID:-1000}:${GID:-1000}"
+    entrypoint: ["python3", "/data/creer-projet.py"]
+    environment:
+      HOME: /tmp
+    volumes:
+      - ./qgis:/data
+      - ./qgis/pg_service.conf:/etc/postgresql-common/pg_service.conf:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build: ./app
+    ports:
+      - "127.0.0.1:8088:80"
+    depends_on:
+      - qgis

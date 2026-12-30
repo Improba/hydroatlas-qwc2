@@ -1,0 +1,194 @@
+{
+ "themes": {
+  "title": "root",
+  "subdirs": [],
+  "items": [
+   {
+    "url": "/ows/hydroatlas",
+    "id": "hydroatlas",
+    "name": "HydroAtlas",
+    "title": "HydroAtlas",
+    "description": "",
+    "attribution": {
+     "Title": "Hub'Eau, HAROPA",
+     "OnlineResource": "https://hubeau.eaufrance.fr"
+    },
+    "abstract": "",
+    "keywords": "",
+    "onlineResource": "/ows/hydroatlas",
+    "contact": {
+     "person": "",
+     "organization": "",
+     "position": "",
+     "phone": "",
+     "email": ""
+    },
+    "availableFormats": [
+     "image/jpeg",
+     "image/png",
+     "image/png; mode=16bit",
+     "image/png; mode=8bit",
+     "image/png; mode=1bit",
+     "application/dxf",
+     "application/pdf"
+    ],
+    "version": "1.3.0",
+    "infoFormats": [
+     "text/plain",
+     "text/html",
+     "text/xml",
+     "application/vnd.ogc.gml",
+     "application/vnd.ogc.gml/3.1.1",
+     "application/json",
+     "application/geo+json"
+    ],
+    "bbox": {
+     "crs": "EPSG:4326",
+     "bounds": [
+      0.765346,
+      49.384109,
+      1.016994,
+      49.478279
+     ]
+    },
+    "initialBbox": {
+     "crs": "EPSG:2154",
+     "bounds": [
+      538000,
+      6922800,
+      556000,
+      6932800
+     ]
+    },
+    "sublayers": [
+     {
+      "name": "stations_publiques",
+      "title": "Stations publiques (hauteur)",
+      "geometryType": "Point",
+      "visibility": true,
+      "queryable": true,
+      "displayField": "nom",
+      "opacity": 255,
+      "styles": {
+       "default": "default"
+      },
+      "style": "default",
+      "bbox": {
+       "crs": "EPSG:4326",
+       "bounds": [
+        0.815662,
+        49.400621,
+        0.921636,
+        49.449885
+       ]
+      },
+      "dimensions": []
+     },
+     {
+      "name": "stations_fictives",
+      "title": "Stations fictives (débit et alerte)",
+      "geometryType": "Point",
+      "visibility": true,
+      "queryable": true,
+      "displayField": "nom",
+      "opacity": 255,
+      "styles": {
+       "default": "default"
+      },
+      "style": "default",
+      "bbox": {
+       "crs": "EPSG:4326",
+       "bounds": [
+        0.80137,
+        49.405419,
+        0.869548,
+        49.458712
+       ]
+      },
+      "dimensions": []
+     }
+    ],
+    "expanded": true,
+    "externalLayers": [],
+    "backgroundLayers": [
+     {
+      "name": "plan",
+      "visibility": true
+     },
+     {
+      "name": "photo"
+     }
+    ],
+    "searchProviders": [],
+    "mapCrs": "EPSG:2154",
+    "drawingOrder": [
+     "stations_fictives",
+     "stations_publiques"
+    ],
+    "legendUrl": "/ows/hydroatlas?",
+    "featureInfoUrl": "/ows/hydroatlas?",
+    "printUrl": "/ows/hydroatlas?",
+    "editConfig": null,
+    "thumbnail": "img/genmapthumbs/hydroatlas.png",
+    "wms_name": "hydroatlas"
+   }
+  ],
+  "defaultTheme": "hydroatlas",
+  "defaultMapCrs": "EPSG:2154",
+  "defaultScales": [
+   200000,
+   100000,
+   80000,
+   60000,
+   50000,
+   40000,
+   25000,
+   15000,
+   10000,
+   5000,
+   2500
+  ],
+  "defaultSearchProviders": [],
+  "defaultBackgroundLayers": [],
+  "externalLayers": [],
+  "backgroundLayers": [
+   {
+    "name": "plan",
+    "title": "Plan IGN",
+    "type": "wms",
+    "url": "https://data.geopf.fr/wms-r/wms",
+    "version": "1.3.0",
+    "format": "image/png",
+    "tiled": true,
+    "params": {
+     "LAYERS": "GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2",
+     "STYLES": ""
+    },
+    "attribution": {
+     "Title": "IGN, Géoplateforme",
+     "OnlineResource": "https://cartes.gouv.fr"
+    },
+    "thumbnail": "img/mapthumbs/default.jpg"
+   },
+   {
+    "name": "photo",
+    "title": "Photographies aériennes",
+    "type": "wms",
+    "url": "https://data.geopf.fr/wms-r/wms",
+    "version": "1.3.0",
+    "format": "image/jpeg",
+    "tiled": true,
+    "params": {
+     "LAYERS": "HR.ORTHOIMAGERY.ORTHOPHOTOS",
+     "STYLES": ""
+    },
+    "attribution": {
+     "Title": "IGN, Géoplateforme",
+     "OnlineResource": "https://cartes.gouv.fr"
+    },
+    "thumbnail": "img/mapthumbs/default.jpg"
+   }
+  ],
+  "defaultWMSVersion": "1.3.0"
+ }
+}

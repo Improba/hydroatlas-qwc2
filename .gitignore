@@ -1,0 +1,8 @@
+node_modules/
+prod/
+app/icons/build/
+app/static/assets/img/genmapthumbs/
+*~
+*.qgd
+__pycache__/
+*_attachments.zip

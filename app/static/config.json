@@ -1,0 +1,250 @@
+{
+  "availableLocales": {
+    "fr-FR": "Français"
+  },
+  "urlPositionFormat": "centerAndZoom",
+  "urlPositionCrs": "",
+  "loadTranslationOverrides": false,
+  "omitUrlParameterUpdates": false,
+  "preserveExtentOnThemeSwitch": true,
+  "preserveBackgroundOnThemeSwitch": true,
+  "preserveNonThemeLayersOnThemeSwitch": false,
+  "storeAllLayersInPermalink": false,
+  "allowReorderingLayers": true,
+  "preventSplittingGroupsWhenReordering": false,
+  "allowLayerTreeSeparators": false,
+  "flattenLayerTreeGroups": false,
+  "allowRemovingThemeLayers": true,
+  "globallyDisableDockableDialogs": false,
+  "globallyDisableMaximizeableDialogs": false,
+  "searchThemes": true,
+  "searchThemeLayers": true,
+  "allowAddingOtherThemes": true,
+  "allowFractionalZoom": false,
+  "localeAwareNumbers": false,
+  "geodesicMeasurements": true,
+  "trustWmsCapabilityURLs": false,
+  "identifyTool": "Identify",
+  "wmsDpi": 96,
+  "wmsHidpi": false,
+  "wmsMaxGetUrlLength": 2048,
+  "qgisServerVersion": 3,
+  "defaultColorScheme": "default",
+  "defaultFeatureStyle": {
+    "strokeColor": [
+      0,
+      0,
+      255,
+      1
+    ],
+    "strokeWidth": 1,
+    "strokeDash": [
+      4
+    ],
+    "fillColor": [
+      255,
+      0,
+      255,
+      0.33
+    ],
+    "circleRadius": 10,
+    "textFill": "black",
+    "textStroke": "white",
+    "textFont": "11pt sans-serif"
+  },
+  "projections": [
+    {
+      "code": "EPSG:2154",
+      "proj": "+proj=lcc +lat_0=46.5 +lon_0=3 +lat_1=49 +lat_2=44 +x_0=700000 +y_0=6600000 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs +type=crs",
+      "label": "RGF93 / Lambert-93"
+    }
+  ],
+  "plugins": {
+    "common": [
+      {
+        "name": "API"
+      },
+      {
+        "name": "BackgroundSwitcher",
+        "cfg": {
+          "position": 0
+        }
+      },
+      {
+        "name": "BottomBar",
+        "cfg": {
+          "scalebarOptions": {
+            "units": "metric"
+          },
+          "termsUrl": "",
+          "viewertitleUrlTarget": "_blank",
+          "viewertitleUrl": ""
+        }
+      },
+      {
+        "name": "HomeButton",
+        "cfg": {
+          "position": 4
+        }
+      },
+      {
+        "name": "HydroAtlas",
+        "cfg": {
+          "side": "right"
+        },
+        "mapClickAction": "identify"
+      },
+      {
+        "name": "Identify",
+        "cfg": {
+          "params": {
+            "FI_POINT_TOLERANCE": 16,
+            "FI_LINE_TOLERANCE": 8,
+            "FI_POLYGON_TOLERANCE": 4,
+            "feature_count": 20,
+            "region_feature_count": 100
+          },
+          "enableExport": true,
+          "exportGeometry": true,
+          "longAttributesDisplay": "wrap",
+          "resultDisplayMode": "flat",
+          "clearResultsOnClose": true,
+          "geometry": {
+            "initialWidth": 480,
+            "initialHeight": 550,
+            "initialX": 0,
+            "initialY": 0
+          }
+        }
+      },
+      {
+        "name": "LayerTree",
+        "cfg": {
+          "showLegendIcons": true,
+          "showRootEntry": true,
+          "showQueryableIcon": true,
+          "allowMapTips": true,
+          "mapTipsEnabled": false,
+          "allowCompare": false,
+          "allowImport": false,
+          "groupTogglesSublayers": false,
+          "grayUnchecked": false,
+          "layerInfoWindowSize": {
+            "width": 480,
+            "height": 400
+          },
+          "bboxDependentLegend": true,
+          "scaleDependentLegend": "theme",
+          "showToggleAllLayersCheckbox": true,
+          "enableVisibleFilter": true,
+          "extraLegendParameters": ""
+        },
+        "mapClickAction": "identify"
+      },
+      {
+        "name": "Map",
+        "cfg": {
+          "mapOptions": {
+            "zoomDuration": 250,
+            "enableRotation": true,
+            "panStepSize": 0.25,
+            "panPageSize": 0.1,
+            "constrainExtent": false
+          },
+          "toolsOptions": {
+            "LocateSupport": {
+              "stopFollowingOnDrag": true,
+              "startupMode": "DISABLED"
+            }
+          },
+          "swipeGeometryTypeBlacklist": [],
+          "swipeLayerNameBlacklist": []
+        }
+      },
+      {
+        "name": "MapCopyright",
+        "cfg": {
+          "showThemeCopyrightOnly": false,
+          "prefixCopyrightsWithLayerName": false
+        }
+      },
+      {
+        "name": "Measure",
+        "cfg": {
+          "showMeasureModeSwitcher": true,
+          "snappingActive": false,
+          "snapping": true
+        }
+      },
+      {
+        "name": "Share",
+        "cfg": {
+          "showSocials": true,
+          "showLink": true,
+          "showQRCode": true
+        },
+        "mapClickAction": "identify"
+      },
+      {
+        "name": "TopBar",
+        "cfg": {
+          "toolbarItems": [
+            {
+              "key": "HydroAtlas",
+              "icon": "info-sign",
+              "title": "HydroAtlas"
+            },
+            {
+              "key": "LayerTree",
+              "icon": "layers"
+            },
+            {
+              "key": "Measure",
+              "mode": "LineString",
+              "icon": "measure_line"
+            }
+          ],
+          "menuItems": [
+            {
+              "key": "HydroAtlas",
+              "icon": "info-sign",
+              "title": "HydroAtlas"
+            },
+            {
+              "key": "LayerTree",
+              "icon": "layers"
+            },
+            {
+              "key": "Measure",
+              "icon": "measure"
+            },
+            {
+              "key": "Share",
+              "icon": "share"
+            }
+          ],
+          "logoUrl": "/",
+          "appMenuVisibleOnStartup": false
+        }
+      }
+    ],
+    "mobile": [],
+    "desktop": [
+      {
+        "name": "ZoomIn",
+        "cfg": {
+          "position": 3
+        }
+      },
+      {
+        "name": "ZoomOut",
+        "cfg": {
+          "position": 2
+        }
+      }
+    ]
+  },
+  "startupTask": {
+    "key": "HydroAtlas"
+  }
+}
