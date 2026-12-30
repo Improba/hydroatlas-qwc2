@@ -1,5 +1,7 @@
 # HydroAtlas sur QWC2
 
+> **In English.** HydroAtlas is a small web map that shows water level stations on the river Seine. It is built on [QGIS Web Client (QWC2)](https://github.com/qgis/qwc2), QGIS Server and PostGIS, and adds one custom QWC2 component. It mixes three public stations with eight fictional ones. To run it with Docker: `docker compose up -d --build`, then open <http://localhost:8088>. The rest of this README is in French.
+
 HydroAtlas est une petite application cartographique qui lit des stations hydrométriques de la Seine, autour de Jumièges. Elle fonctionne sur [QGIS Web Client (QWC2)](https://github.com/qgis/qwc2), branché sur QGIS Server et PostGIS.
 
 Elle illustre une règle simple : **une mesure à zéro est une mesure, une mesure absente reste absente.**
